@@ -1,0 +1,24 @@
+id,claim,where_used,source,source_date,confidence,status,acceptable_wording
+C01,"~5,000 t (5 million kg) plastic/yr flows from Mumbai waterways to Arabian Sea",Slide 2; abstract,InnovateX brief p.4 (original survey unnamed),2026,Medium,Quoted secondary estimate,"A survey estimate quoted in the InnovateX brief"
+C02,BMC trash booms commissioned July 2022 after NGT directions,Slide 2 notes,Free Press Journal 30 Jul 2026,2026-07-30,High,Verified (article opened),"BMC commissioned trash booms in July 2022"
+C03,8 boom locations incl. Mithi Oshiwara Poisar Dahisar Vakola,Slide 2,Hindustan Times / Citizen Matters Oct 2022 (via search summary),2022-10,Medium,Primary article not opened,"October 2022 reporting listed eight locations"
+C04,"Rs 14.5 cr two-year O&M contract, six rivers/nullahs",Slide 2,Free Press Journal 30 Jul 2026,2026-07-30,High,Verified,"approved July 2026 for six rivers and nullahs (names not given)"
+C05,No public record of between-visit condition monitoring,Slide 2,Team search,2026-10,Low,Absence of evidence only,"we found no public record of..."
+C06,Overloaded booms can be overtopped/bypassed/damaged,Slide 2,General engineering reasoning; boom research,n/a,Medium,Not Mumbai-specific evidence,"can be" (never "are routinely")
+C07,Differential level used for screen clog alarms,Slide 3,AMETEK app note; Aquasition,2019+,High,Verified,As stated
+C08,Camera monitoring of trash screens exists,Slide 3,Aquasition,2019,High,Verified (vendor),As stated
+C09,Mooring/boom line load measured in practice/research,Slide 3,Trelleborg; IPT/IAHR; Ocean Eng. 2022 (abstract),various,Medium,Ocean Eng full text not accessed,"exists in ports and boom research"
+C10,Matrix ratings (filled/half/empty),Slide 3,Team judgement,2026-10,Low,Opinion,"our reading of published descriptions"
+C11,StarDust combination is globally novel,NOT USED,None,n/a,None,Unverified - do not claim,"we do not claim combining sensors is new"
+C12,Combined logic improves decisions,Slides 3/6,None yet,n/a,None,Hypothesis,"we propose to test whether..."
+C13,Bench budget Rs 9950,Slide 6; A3,Team planning allowances,2026,Medium,Not quotes,"planning estimate, not supplier quotes or field price"
+C14,Arithmetic 8650 x 1.15 = 9947.50 -> 9950,Slide 6,Calculation,2026-10,High,Checked,As stated
+C15,Field unit cost,NOT STATED,None,n/a,None,Unknown,"needs site quotations"
+C16,JSN-SR04T echo is 5 V needing level shift,Slide 4,Datasheet (team-supplied),n/a,Medium,Verify on purchased module,"level-shifted to 3.3 V"
+C17,Malad Creek catchment as pilot,Slides 2/7,Brief names Malad as example,2026,n/a,Candidate only; no survey/permission,"proposed candidate area"
+C18,Thresholds / persistence values,NOT STATED,None,n/a,None,Not set,"set by calibration; none validated"
+C19,Flood prevention,NOT CLAIMED,None,n/a,None,Unsupported,"does not guarantee flood prevention"
+C20,Environmental / financial benefits,Slide 7,None,n/a,None,Prospective,"prospective until measured"
+C21,Working prototype / results,NOT CLAIMED,None,n/a,None,Not built,"planned test, not results"
+C22,Municipal partnership,NOT CLAIMED,None,n/a,None,None exists,"no permissions or partnership yet"
+C23,Official Round 1 submission format / word limit,Abstract header,Brief contradictory; portal unreadable,2026-10,Low,Unresolved,"check portal Doubt section"
